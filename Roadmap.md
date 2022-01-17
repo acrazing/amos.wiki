@@ -1,0 +1,11 @@
+- [ ] core
+- [ ] selector caches
+- [ ] conflict dispatch policy
+- [ ] shapes
+- [ ] boxes
+- [ ] persist
+- [ ] devtools
+- [ ] react binding
+- [ ] io
+- [ ] optimistic actions
+- [ ] offline
